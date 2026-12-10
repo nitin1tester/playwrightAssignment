@@ -1,0 +1,4 @@
+{"level":"INFO","time":"2026-12-10T20:03:46.014Z","pid":5504,"environment":"development","endpoint":"/booking","payload":{"firstname":"Delete","lastname":"Test","totalprice":700,"depositpaid":true,"bookingdates":{"checkin":"2025-07-01","checkout":"2025-07-03"},"additionalneeds":"Dinner"},"msg":"Creating booking"}
+{"level":"INFO","time":"2026-12-10T20:03:46.021Z","pid":5504,"environment":"development","status":200,"response":{"bookingid":1244,"booking":{"firstname":"Delete","lastname":"Test","totalprice":700,"depositpaid":true,"bookingdates":{"checkin":"2025-07-01","checkout":"2025-07-03"},"additionalneeds":"Dinner"}},"msg":"Booking created successfully"}
+{"level":"INFO","time":"2026-12-10T20:03:46.022Z","pid":5504,"environment":"development","bookingId":1244,"msg":"Deleting booking"}
+{"level":"INFO","time":"2026-12-10T20:03:46.028Z","pid":5504,"environment":"development","bookingId":1244,"status":201,"msg":"Booking deleted successfully"}
