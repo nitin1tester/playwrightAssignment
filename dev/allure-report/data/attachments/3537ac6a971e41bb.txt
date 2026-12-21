@@ -1,2 +1,0 @@
-{"level":"INFO","time":"2026-12-20T10:22:29.548Z","pid":4585,"environment":"development","bookingId":999999,"msg":"Fetching booking details"}
-{"level":"INFO","time":"2026-12-20T10:22:29.593Z","pid":4585,"environment":"development","bookingId":999999,"status":404,"msg":"Booking fetch response received"}
