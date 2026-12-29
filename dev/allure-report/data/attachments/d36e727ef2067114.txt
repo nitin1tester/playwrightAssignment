@@ -1,0 +1,4 @@
+{"level":"INFO","time":"2026-12-29T12:59:45.795Z","pid":4648,"environment":"development","endpoint":"/auth","payload":{"username":"admin","password":"password123"},"msg":"Creating authentication token"}
+{"level":"INFO","time":"2026-12-29T12:59:45.836Z","pid":4648,"environment":"development","status":200,"response":{"token":"455a44683bea75d"},"msg":"Authentication response received"}
+{"level":"INFO","time":"2026-12-29T12:59:45.854Z","pid":4648,"environment":"development","endpoint":"/auth","payload":{"username":"admin","password":"password123"},"msg":"Creating authentication token"}
+{"level":"INFO","time":"2026-12-29T12:59:45.862Z","pid":4648,"environment":"development","status":200,"response":{"token":"be56481874c9106"},"msg":"Authentication response received"}
