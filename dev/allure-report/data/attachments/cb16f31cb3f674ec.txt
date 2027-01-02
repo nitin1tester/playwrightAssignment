@@ -1,4 +1,0 @@
-{"level":"INFO","time":"2027-01-01T13:07:33.446Z","pid":4560,"environment":"development","endpoint":"/booking","payload":{"firstname":"Nitin","lastname":"Rastogi","totalprice":500,"depositpaid":true,"bookingdates":{"checkin":"2025-09-01","checkout":"2025-09-05"},"additionalneeds":"Breakfast"},"msg":"Creating booking"}
-{"level":"INFO","time":"2027-01-01T13:07:33.452Z","pid":4560,"environment":"development","status":200,"response":{"bookingid":3244,"booking":{"firstname":"Nitin","lastname":"Rastogi","totalprice":500,"depositpaid":true,"bookingdates":{"checkin":"2025-09-01","checkout":"2025-09-05"},"additionalneeds":"Breakfast"}},"msg":"Booking created successfully"}
-{"level":"INFO","time":"2027-01-01T13:07:33.453Z","pid":4560,"environment":"development","bookingId":3244,"msg":"Fetching booking details"}
-{"level":"INFO","time":"2027-01-01T13:07:33.459Z","pid":4560,"environment":"development","bookingId":3244,"status":200,"msg":"Booking fetch response received"}
